@@ -3,7 +3,7 @@ local Players = game:GetService("Players")
 local SCRIPTS = {
 	[94073499984480] = "https://raw.githubusercontent.com/Tetekubb/saimaivectra/refs/heads/main/saimai.lua", -- saimai tr
 	[97393041934796] = "https://raw.githubusercontent.com/Tetekubb/decay/refs/heads/main/decayvectra.lua",
-	[92008398898600] = "https://raw.githubusercontent.com/Tetekubb/saimaivectra/refs/heads/main/saimai.lua", -- saimai rp
+	[92008398898600] = "https://raw.githubusercontent.com/Tetekubb/smcmdrp/refs/heads/main/twoinonesm.lua", -- saimai rp
 }
 
 local url = SCRIPTS[game.PlaceId]
